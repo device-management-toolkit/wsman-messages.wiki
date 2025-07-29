@@ -37,9 +37,4 @@ To undo the links, in the referencing projects
 > npm unlink @open-amt-cloud-toolkit/wsman-messages
 ```
 
-And to remove the global link, I think it is easiest to just delete the link shown by the ls command
-(this example has paths created by nvm ... node version manager)
-```
-rm -rf ~/.nvm/versions/node/v16.16.0/lib/node_modules/@open-amt-cloud-toolkit
-```
 

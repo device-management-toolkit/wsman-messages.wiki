@@ -1,5 +1,4 @@
 ## Use wsman messages locally instead of the published library
-### NOTE: these directions are specific because what I saw online of simply using npm link/unlink was not working.  
 
 At the root of this project
 ```

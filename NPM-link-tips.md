@@ -18,7 +18,7 @@ Copy in the package.json
 Now the dist folder is ready to be referenced as a published package,
 so navigatge to the project referencing wsman-messages and cre
 ```
-> cd ~/open-amt-cloud-toolkit/rps
+> cd ~/deployment/rps
 > npm link ../../wsman-messages/dist/
 ```
 

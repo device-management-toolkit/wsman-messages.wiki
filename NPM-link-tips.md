@@ -34,7 +34,7 @@ This will create a global npm link to the @open-amt-cloud-toolkit/wsman-messages
 
 To undo the links, in the referencing projects
 ```
-> npm unlink @open-amt-cloud-toolkit/wsman-messages
+> npm unlink @device-management-toolkit/wsman-messages
 ```
 
 

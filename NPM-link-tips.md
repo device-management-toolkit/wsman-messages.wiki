@@ -2,7 +2,7 @@
 
 At the root of this project
 ```
-> cd ~/open-amt-cloud-toolkit/wsman-messages
+> cd ~/deployment/wsman-messages
 ```
 
 Compile the project, which will create a ./dist folder with compilation artifacts
